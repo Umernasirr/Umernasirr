@@ -1,28 +1,32 @@
 # Umer Nasir
 
-**Senior Full-Stack Engineer** | React, TypeScript, Python, Flask
+**Full-Stack Engineer** · React and TypeScript · Python and Flask
 
-I’m a full-stack engineer with 5+ years of experience building and maintaining web products for remote teams. My work spans frontend and backend development, cloud infrastructure, testing, and CI/CD, with experience across B2B SaaS, healthcare, and marketplace products.
+I build web products end to end, from customer-facing interfaces to APIs and cloud deployments. Over the past 5+ years, I’ve worked with distributed teams on SaaS, healthcare, and marketplace products, and I enjoy turning complicated workflows into software people can rely on.
 
-## Experience highlights
+**A few results:**
 
-- Contributed to a shared platform supporting five production compliance applications.
-- Built document automation that reduced client onboarding from more than three weeks to 2–3 days and produces 60+ reports and contracts each month.
-- Developed a retrieval-augmented audit assistant with streaming responses grounded in client documents.
-- Worked on a healthcare recruiting platform serving 15+ enterprise clients, including interview and scheduling features.
+- Reduced a client onboarding process from 3+ weeks to 2–3 days with document automation.
+- Helped build the shared platform behind five production compliance applications.
+- Delivered recruiting workflows for a healthcare platform used by 15+ enterprise clients.
 
-## Technical skills
+## Selected work
+
+- **Document automation:** Built a system that generates 60+ branded reports and contracts each month.
+- **Compliance platform:** Contributed to shared services and product features used across five applications.
+- **Healthcare recruiting:** Developed interview and scheduling features for enterprise clients.
+- **Audit assistant:** Built document-based search and streaming responses to help teams review client materials.
+
+## Tools I use
 
 **Frontend:** TypeScript, React, Next.js, TanStack Query, Redux, Material UI, Tailwind CSS  
 **Backend:** Python, Flask, Node.js, NestJS, REST APIs  
-**Data and infrastructure:** MongoDB, PostgreSQL, Redis, AWS, Docker, GitHub Actions  
-**Integrations:** OpenAI API, Anthropic API, Stripe, WebRTC
+**Data and cloud:** MongoDB, PostgreSQL, Redis, AWS, Docker, GitHub Actions  
+**Integrations:** Stripe, WebRTC, OpenAI API, Anthropic API
 
-## Projects
+## Personal projects
 
-- [SortMoments](https://github.com/Umernasirr/SortMoments) — Photo organization using machine learning.
-- [Portfolio](https://github.com/Umernasirr/Portfolio) — Portfolio site and selected work.
-
-## Links
+- [SortMoments](https://github.com/Umernasirr/SortMoments) — A photo organizer that groups images by person.
+- [Portfolio](https://github.com/Umernasirr/Portfolio) — Selected projects and background.
 
 [Portfolio](https://umernasirr.github.io/) · [LinkedIn](https://www.linkedin.com/in/umer-nasir/)
